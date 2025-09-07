@@ -1,0 +1,11 @@
+# Allow everything explicitly
+!*/
+!.gitignore
+!**/*.py
+!**/*.txt
+!**/*.cfg
+!**/*.json
+!**/*.csv
+!**/*.md
+!**/*.pyc
+!**/*.exe
